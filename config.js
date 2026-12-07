@@ -7,16 +7,16 @@ window.FAU_CONFIG = {
   },
   events: [
     {
-      date: "SAT NOV 21 · 2:30 PM",
-      label: "FOOTBALL",
-      opponent: "SOUTH FLORIDA",
-      kickoff: "2026-11-21T14:30:00-05:00",
+      date: "FRI DEC 18 · 11:00 AM · REMOTE SUPPORT",
+      label: "BOCA RATON BOWL",
+      opponent: "UCONN",
+      kickoff: "2026-12-18T11:00:00-05:00",
       scoreboard: {
         provider: "ESPN",
         sport: "football",
         league: "college-football",
-        date: "20261121",
-        eventId: "401862833"
+        date: "20261218",
+        eventId: "401874405"
       }
     }
   ],
